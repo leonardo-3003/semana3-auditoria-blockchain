@@ -43,3 +43,7 @@ Defina una lista de aceptación verificable: causa identificada, hallazgos corre
 ## Comunicación y cierre
 
 Redacte para el informe un aviso simulado que diferencie hechos e hipótesis e indique operaciones afectadas y próximo hito de revisión. No lo envíe. Conserve cronología, tiempo de detección y contención propuesto, efectos, causa, riesgo residual y acciones con responsable. El comité acepta los riesgos que permanezcan y registra las condiciones para una futura operación.
+
+## Aplicación al caso CacaoAndes
+
+El incidente correlacionado de los bloques 103 y 105, con responsables, tiempos objetivo, criterios de salida, lista de reanudación y aviso simulado, se desarrolla en la sección «Respuesta y gobierno de cambios» de `docs/INFORME.md`.

@@ -15,7 +15,6 @@ contract BovedaSegura is AccessControl, Pausable, ReentrancyGuard {
     error CantidadCero();
     error SinSaldo();
     error TransferenciaFallida();
-    error Pendiente(string tarea);
     event Deposito(address indexed cuenta, uint256 cantidad);
     event Retiro(address indexed cuenta, uint256 cantidad);
 
@@ -28,18 +27,27 @@ contract BovedaSegura is AccessControl, Pausable, ReentrancyGuard {
 
     /// @dev T1 valida el importe y registra la obligación respaldada por ETH local.
     function depositar() external payable whenNotPaused {
-        revert Pendiente("T1");
+        if (msg.value == 0) revert CantidadCero();
+        saldos[msg.sender] += msg.value;
+        totalObligaciones += msg.value;
+        emit Deposito(msg.sender, msg.value);
     }
 
     /// @dev T2 consume el saldo antes de interactuar y comprueba la llamada.
     /// nonReentrant es una segunda defensa y ya forma parte de la interfaz inicial.
     function retirarTodo() external nonReentrant whenNotPaused {
-        revert Pendiente("T2");
+        uint256 cantidad = saldos[msg.sender];
+        if (cantidad == 0) revert SinSaldo();
+        saldos[msg.sender] = 0;
+        totalObligaciones -= cantidad;
+        (bool ok, ) = payable(msg.sender).call{value: cantidad}("");
+        if (!ok) revert TransferenciaFallida();
+        emit Retiro(msg.sender, cantidad);
     }
 
     /// @dev T3 aplica la misma autorización a pausa y reanudación.
     function _comprobarPausador() internal view {
-        revert Pendiente("T3");
+        _checkRole(PAUSADOR);
     }
 
     function pausar() external { _comprobarPausador(); _pause(); }

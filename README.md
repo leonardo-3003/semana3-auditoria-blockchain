@@ -6,6 +6,22 @@ Esta es la práctica semanal evaluada. Aplique el procedimiento de MediRuta para
 
 Tiempo orientativo: tres a cuatro horas después del laboratorio guiado. La calificación utiliza la rúbrica institucional de 40 puntos. No entregue una segunda práctica por el guiado.
 
+## Estado de la entrega
+
+Integrantes:
+
+- Leonardo Andres Carrio Campoverde (leonardo-3003)
+- Jose Luis Chanahuano Azogue (JoseLuisCh)
+- Denis Fernando Llamuca Melena (Monkyfernando15)
+
+Tareas T1 a T7 completadas: 53 comprobaciones de actividad y ocho pruebas base correctas. Los resultados están en `evidencias/` y el análisis en `docs/INFORME.md`. Los recuentos de tareas pendientes que se citan más abajo describen el repositorio inicial. Para reproducir los resultados desde una carpeta limpia:
+
+```sh
+npm ci --ignore-scripts
+node scripts/ejecutar.mjs
+node --test test/*.test.mjs
+```
+
 ## Preparación
 
 Instale Node.js 24 con npm. Descomprima el repositorio y abra una terminal en la carpeta con `package.json`.

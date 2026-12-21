@@ -1,0 +1,66 @@
+[
+  {
+    "etapa": "Depósito víctima vulnerable",
+    "hash": "0x102aa6c1b27ea0323f195de89189a4ff1e935639f8b6ba914941b51b0974f722",
+    "bloque": 3,
+    "status": 1,
+    "gasUsado": "67785",
+    "eventos": 0
+  },
+  {
+    "etapa": "Reentrada vulnerable",
+    "hash": "0x17ea8cdaa03a0c4374886b280654bc14f45e86835b82f5e87a283f0d368f59bc",
+    "bloque": 5,
+    "status": 1,
+    "gasUsado": "200516",
+    "eventos": 0
+  },
+  {
+    "etapa": "Depósito víctima corregida",
+    "hash": "0x29e66c03135fb0e4bf2c15a518e50bd5259dc1adc839131a55e847876bc3cbe0",
+    "bloque": 6,
+    "status": 1,
+    "gasUsado": "69307",
+    "eventos": 1
+  },
+  {
+    "etapa": "Callback bloqueado y retiro propio permitido",
+    "hash": "0x75ffa541c4840779124f9d5c2b96b848b195bb08d35f84c22002594d69bb606f",
+    "bloque": 8,
+    "status": 1,
+    "gasUsado": "167142",
+    "eventos": 2
+  },
+  {
+    "etapa": "Pausa no autorizada rechazada",
+    "hash": "0x6d4afc5746f2eee5a4b1f4caa5370e21132a190d7a804a80ad785412472295fd",
+    "bloque": 9,
+    "status": 0,
+    "gasUsado": "23739",
+    "eventos": 0
+  },
+  {
+    "etapa": "Contención por seguridad",
+    "hash": "0x87e637b38afab8af37ad78bc3cb3ef22d9dca698cb6741be52ca62523df201f1",
+    "bloque": 10,
+    "status": 1,
+    "gasUsado": "47050",
+    "eventos": 1
+  },
+  {
+    "etapa": "Recuperación autorizada",
+    "hash": "0x04593e3b298e0225b90d64425f1b9b2aae0626c733e5d16dded6a7df824ac050",
+    "bloque": 11,
+    "status": 1,
+    "gasUsado": "25173",
+    "eventos": 1
+  },
+  {
+    "etapa": "Retiro legítimo de la víctima",
+    "hash": "0x44e5b674f3b98eca4069768ed10ea222183f874a8f25423bf701c27882edb76a",
+    "bloque": 12,
+    "status": 1,
+    "gasUsado": "37762",
+    "eventos": 1
+  }
+]
