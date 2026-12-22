@@ -31,14 +31,16 @@ Condiciones para pasar de la fase local: revisión independiente del código, ad
 | Ejecución | 21 de diciembre de 2026, Windows 11. El reloj de la EVM está fijado en octubre de 2026 por la configuración |
 | Código de partida | Commit `c6394b2`; las correcciones se identifican con los hashes siguientes |
 
-Hashes SHA-256 de los fuentes revisados:
+Hashes SHA-256 de los fuentes revisados, calculados sobre los archivos tal como están en GitHub (fin de línea LF):
 
 ```text
-4e5572b0a727b70996bf17e1c94c846865f35fe2e80795544e3df8a8c9382e72  contracts/BovedaSegura.sol
-bcafe79155fead5ce54ea2f8797283970e6571dc03cd3438349e73b770767a81  contracts/BovedaVulnerable.sol
-c9c3cd808b568ba6666c8fb8ac2fb9b1a6ac9b02772f317c6f30676863d265ab  contracts/ReceptoresDePrueba.sol
+b3e0e70483ad8bdf042ccb3c30bbff1642bb2a42ff259dfce945c74b861a8199  contracts/BovedaSegura.sol
+85dead18670a5929b94a37dd7529ea88e25c8e179feaf2c7cbdc280bd5fbf01c  contracts/BovedaVulnerable.sol
+ee1858bb1b42ce9c2d63341c504f8235b33f2074a407def9f77b73ea4775b2b2  contracts/ReceptoresDePrueba.sol
 a67bf204d3e676724b47399adefd5a44a10031cd14b463e2a654694fa359306c  src/actividad.mjs
 ```
+
+En una copia de trabajo de Windows, Git puede convertir los saltos de línea a CRLF y el hash cambia aunque el código sea idéntico. Los tres contratos con CRLF dan `4e5572b0…` (`BovedaSegura.sol`), `bcafe791…` (`BovedaVulnerable.sol`) y `c9c3cd80…` (`ReceptoresDePrueba.sol`). Para comprobarlo en Linux o en Git Bash: `sha256sum contracts/*.sol src/actividad.mjs`.
 
 Direcciones de la sesión registrada en `evidencias/demostracion.json`:
 
