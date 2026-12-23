@@ -18,6 +18,9 @@ contract BovedaSegura is AccessControl, Pausable, ReentrancyGuard {
     event Deposito(address indexed cuenta, uint256 cantidad);
     event Retiro(address indexed cuenta, uint256 cantidad);
 
+    /// @notice Asigna inicialmente la administración de roles y la facultad de pausa a cuentas distintas.
+    /// @dev El rol PAUSADOR no recibe permisos administrativos; la administración conserva la capacidad de gestionar roles.
+
     constructor(address administrador, address seguridad) {
         if (administrador == address(0) || seguridad == address(0)) revert DireccionInvalida();
         if (administrador == seguridad) revert RolesNoSeparados();
